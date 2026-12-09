@@ -1,47 +1,124 @@
-<div align="center">
-<img 
-  src="https://github.com/MeteoraAg/.github/blob/main/meteora/meteora-banner.png?raw=true" 
-  style="width:100%; height:100%;"
-/>
-</div>
+![Meteora](https://github.com/MeteoraAg/.github/blob/main/meteora/meteora-banner.gif?raw=true)
 
+### Building world-class dynamic liquidity pools for the biggest LP community.
 
-# Meteora ☄️
+[App](https://app.meteora.ag) · [Docs](https://docs.meteora.ag) · [Discord](https://discord.gg/meteora) · [X](https://x.com/MeteoraAG)
 
-### Building the most dynamic liquidity pools for Liquidity Providers, Launchpads and Launches
+---
 
-## Documentation
-- [We Build Liquidity Pools](https://docs.meteora.ag)
+## About
 
-## Programs
+Meteora is the dynamic liquidity infrastructure powering Solana’s most successful token launches and biggest LP community. Whether you’re an LP maximizing returns, a launchpad delivering deep day-one liquidity, a team launching a token, or a builder integrating liquidity primitives, Meteora gives you the tools to ship fast with unmatched capital efficiency.
 
-- [DAMM v2](https://github.com/MeteoraAg/damm-v2)
-- [Dynamic Bonding Curve](https://github.com/MeteoraAg/dynamic-bonding-curve)
-- [Dynamic Fee Sharing](https://github.com/MeteoraAg/dynamic-fee-sharing)
+The same battle-tested infrastructure powering Meteora’s DLMM, DAMM, and Dynamic Bonding Curve pools is available to you through robust TypeScript and Rust SDKs, as well as free public REST APIs. We handle the complex math, so you can focus on building your product, with world-class support from the Meteora team that wants you to win.
 
-## SDKs
+---
 
-### Typescript 
+## Products
 
-- DLMM SDK [@meteora-ag/dlmm](https://github.com/MeteoraAg/dlmm-sdk)
-- DAMM v1 SDK [@meteora-ag/dynamic-amm-sdk](https://github.com/MeteoraAg/dynamic-amm-sdk)
-- DAMM v2 SDK [@meteora-ag/cp-amm-sdk](https://github.com/MeteoraAg/damm-v2-sdk)
-- Dynamic Bonding Curve SDK [@meteora-ag/dynamic-bonding-curve-sdk](https://github.com/MeteoraAg/dynamic-bonding-curve-sdk)
-- Presale Vault SDK [@meteora-ag/presale](https://github.com/MeteoraAg/presale-sdk)
-- Alpha Vault SDK [@meteora-ag/alpha-vault](https://github.com/MeteoraAg/alpha-vault-sdk)
-- Stake2Earn SDK [@meteora-ag/m3m3](https://github.com/MeteoraAg/stake-for-fee-sdk)
-- Dynamic Vault SDK [@meteora-ag/vault-sdk](https://github.com/MeteoraAg/vault-sdk)
-- Dynamic Fee Sharing SDK [@meteora-ag/dynamic-fee-sharing-sdk](https://github.com/MeteoraAg/dynamic-fee-sharing-sdk)
-- Zap SDK [@meteora-ag/zap-sdk](https://github.com/MeteoraAg/zap-sdk)
-- Pool Farms SDK (for DAMM v1) [@meteora-ag/farming-sdk](https://github.com/MeteoraAg/reward-pool)
+| Product                 | What it covers                                                                                                                                       | Program ID                                    | Code                                                                                                                                                                                         |
+| ----------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **DLMM Pro**            | Tick-based concentrated liquidity. One position can hold up to 45 ranges. Limit orders sit on the same ticks and fill at the tick price.             | `dPro1D5wiqnGMH8vMDG23jh35btTHoWdyqXjqkqxe8n` | [Docs](https://docs.meteora.ag/developer-guides/dlmm-pro) [SDK](https://github.com/MeteoraAg/dlmm-pro-sdk)                                                                                   |
+| **DLMM**                | Bin-based concentrated liquidity, dynamic fees, and pool modes for liquidity mining or limit orders.                                                 | `LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo` | [Docs](https://docs.meteora.ag/developer-guides/dlmm) [SDK](https://github.com/MeteoraAg/dlmm-sdk)                                                                                           |
+| **DAMM v2**             | Constant-product pools. Fixed range or full-range compounding liquidity, position NFTs, liquidity locks, and up to two reward tokens.                | `cpamdpZCGKUy5JxQXB4dcpGPiikHawvSWAd6mEn1sGG` | [Docs](https://docs.meteora.ag/developer-guides/damm-v2) [SDK](https://github.com/MeteoraAg/damm-v2-sdk) [Program](https://github.com/MeteoraAg/damm-v2)                                     |
+| **DBC**                 | Permissionless token launches on a curve of up to 16 segments. New launches graduate to DAMM v2.                                                     | `dbcij3LWUppWqq96dh6gJWwBifmcGfLSB5D4DuSMaqN` | [Docs](https://docs.meteora.ag/developer-guides/dbc) [SDK](https://github.com/MeteoraAg/dynamic-bonding-curve-sdk) [Program](https://github.com/MeteoraAg/dynamic-bonding-curve)             |
+| **Presale Vault**       | A standalone sale before listing. Fixed price, FCFS, or pro rata, with allowlists, refunds, fees, and vesting. Beta.                                 | `presSVxnf9UU8jMxhgSMqaRwNiT36qeBdNeTRKjTdbj` | [Docs](https://docs.meteora.ag/developer-guides/presale-vault) [SDK](https://github.com/MeteoraAg/presale-sdk)                                                                               |
+| **Alpha Vault**         | Quote deposits before a Launch Pool opens. The vault buys during the protected window and distributes the bought token. Works with DLMM and DAMM v2. | `vaU6kP7iNEGkbmPkLmZfGwiGxd4Mob24QQCie5R9kd2` | [Docs](https://docs.meteora.ag/developer-guides/alpha-vault) [SDK](https://github.com/MeteoraAg/alpha-vault-sdk)                                                                             |
+| **Dynamic Fee Sharing** | One token vault, split across 2 to 5 recipients, claimed on-chain.                                                                                   | `dfsdo2UqvwfN8DuUVrMRNfQe11VaiNoKcMqLHVvDPzh` | [Docs](https://docs.meteora.ag/developer-guides/dynamic-fee-sharing) [SDK](https://github.com/MeteoraAg/dynamic-fee-sharing-sdk) [Program](https://github.com/MeteoraAg/dynamic-fee-sharing) |
+| **Zap**                 | Zap in or zap out of a DAMM v2 or DLMM position. Swaps go through a DAMM v2, DLMM, or Jupiter v6 instruction you prepare.                            | `zapvX9M3uf5pvy4wRPAbQgdQsM1xmuiFnkfHKPvwMiz` | [Docs](https://docs.meteora.ag/developer-guides/zap) [SDK](https://github.com/MeteoraAg/zap-sdk)                                                                                             |
 
-### Go
-- DAMM v2 [damm-v2-go](https://github.com/MeteoraAg/damm-v2-go)
-- DBC [dbc-go](https://github.com/MeteoraAg/dbc-go)
+---
 
-## Tools
+## Resources
 
-- [Meteora Invent](https://github.com/MeteoraAg/meteora-invent)
-  - Customise your config and run commands with Metsumi
-  - Launchpads-as-a-Service: Fun Launch Scaffold Repository
-- Manually Migrate Pools on Devnet / Mainnet @ [DBC Manual Migrator UI](https://migrator.meteora.ag)
+| Resource                        | What it is                                                                                                                      |
+| ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| **Meteora Invent**              | [meteora-invent](https://github.com/MeteoraAg/meteora-invent). Includes an Actions CLI, Agent Skills, and a Launchpad Scaffold. |
+| **Meteora Launch Stack**        | [launch.meteora.ag](https://launch.meteora.ag). Create a DBC config key or browse the Meteora Launch Stack.                     |
+| **Meteora DBC Manual Migrator** | [migrator.meteora.ag](https://migrator.meteora.ag). Migrate devnet and mainnet tokens.                                          |
+| **Meteora Brand Kit**           | [brand-kit](https://github.com/MeteoraAg/brand-kit).                                                                            |
+
+`mcp.json`:
+
+```json
+{
+  "mcpServers": {
+    "meteora": {
+      "url": "https://docs.meteora.ag/mcp"
+    }
+  }
+}
+```
+
+Claude Code:
+
+```bash
+claude mcp add --transport http meteora https://docs.meteora.ag/mcp
+```
+
+---
+
+## Quick start
+
+Install the SDK you need, then create a client from a mainnet connection. DLMM creates one client per pool. DLMM Pro, DAMM v2, and DBC each create one client for every pool on that connection. Program IDs are the same on mainnet and devnet. Replace `POOL_ADDRESS` with a pool on that cluster.
+
+```bash
+npm install @meteora-ag/dlmm-pro-sdk @meteora-ag/dlmm @meteora-ag/cp-amm-sdk @meteora-ag/dynamic-bonding-curve-sdk @solana/web3.js @solana/spl-token @coral-xyz/anchor bn.js
+```
+
+```typescript
+import { Connection, PublicKey } from "@solana/web3.js";
+import { DlmmProClient } from "@meteora-ag/dlmm-pro-sdk";
+import DLMM from "@meteora-ag/dlmm";
+import { CpAmm } from "@meteora-ag/cp-amm-sdk";
+import { DynamicBondingCurveClient } from "@meteora-ag/dynamic-bonding-curve-sdk";
+
+const connection = new Connection(
+  "https://api.mainnet-beta.solana.com",
+  "confirmed",
+);
+const poolAddress = new PublicKey("POOL_ADDRESS");
+
+// DLMM Pro. One client covers every pool.
+const dlmmPro = new DlmmProClient(connection);
+const dlmmProPool = await dlmmPro.state.fetchPool(poolAddress);
+
+// DLMM. One client per pool. This address is the getting-started example.
+const dlmmPool = await DLMM.create(
+  connection,
+  new PublicKey("ARwi1S4DaiTG5DX7S4M4ZsrXqpMD1MrTmbu9ue2tpmEq"),
+  { cluster: "mainnet-beta" },
+);
+
+// DAMM v2
+const cpAmm = new CpAmm(connection);
+const dammPool = await cpAmm.fetchPoolState(poolAddress);
+
+// DBC
+const dbc = new DynamicBondingCurveClient(connection, "confirmed");
+const dbcPool = await dbc.state.getPool(poolAddress);
+```
+
+Getting started: [DLMM Pro](https://docs.meteora.ag/developer-guides/dlmm-pro/typescript-sdk/getting-started) · [DLMM](https://docs.meteora.ag/developer-guides/dlmm/typescript-sdk/getting-started) · [DAMM v2](https://docs.meteora.ag/developer-guides/damm-v2/typescript-sdk/getting-started) · [DBC](https://docs.meteora.ag/developer-guides/dbc/typescript-sdk/getting-started).
+
+---
+
+## Security
+
+To report a vulnerability in DLMM Pro, DLMM, DAMM v2, or DBC, email [security_met@meteora.ag](mailto:security_met@meteora.ag). Do not post the details publicly before it is fixed.
+
+Include the following in the email:
+
+- The affected program and version or commit.
+- A description of the vulnerability, any required conditions, and its impact.
+- Steps to reproduce the issue.
+
+Attach supporting files only when they are necessary. Markdown files and source code needed to reproduce the issue are accepted. Reports that contain archives (ZIP, RAR, or TAR), PDFs, compiled binaries, or executable files will not be reviewed.
+
+Published reviews are in the [audit index](https://docs.meteora.ag/resources/audits/overview).
+
+---
+
+## Links
+
+[Discord](https://discord.gg/meteora) · [X](https://x.com/MeteoraAG) · [Blog](https://blog.meteora.ag) · [YouTube](https://www.youtube.com/@meteora-ag) · [LinkedIn](https://www.linkedin.com/company/meteora-ag/)
