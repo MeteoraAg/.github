@@ -84,11 +84,9 @@ const dlmmPro = new DlmmProClient(connection);
 const dlmmProPool = await dlmmPro.state.fetchPool(poolAddress);
 
 // DLMM. One client per pool. This address is the getting-started example.
-const dlmmPool = await DLMM.create(
-  connection,
-  new PublicKey("ARwi1S4DaiTG5DX7S4M4ZsrXqpMD1MrTmbu9ue2tpmEq"),
-  { cluster: "mainnet-beta" },
-);
+const dlmmPool = await DLMM.create(connection, poolAddress, {
+  cluster: "mainnet-beta",
+});
 
 // DAMM v2
 const cpAmm = new CpAmm(connection);
