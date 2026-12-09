@@ -1,6 +1,6 @@
 ![Meteora](https://github.com/MeteoraAg/.github/blob/main/meteora/meteora-banner.gif?raw=true)
 
-### Building world-class dynamic liquidity pools for the biggest LP community.
+### Building world-class dynamic liquidity pools for Liquidity Providers, Launchpads and Token Launches.
 
 [App](https://app.meteora.ag) · [Docs](https://docs.meteora.ag) · [Discord](https://discord.gg/meteora) · [X](https://x.com/MeteoraAG)
 
@@ -84,11 +84,9 @@ const dlmmPro = new DlmmProClient(connection);
 const dlmmProPool = await dlmmPro.state.fetchPool(poolAddress);
 
 // DLMM. One client per pool. This address is the getting-started example.
-const dlmmPool = await DLMM.create(
-  connection,
-  new PublicKey("ARwi1S4DaiTG5DX7S4M4ZsrXqpMD1MrTmbu9ue2tpmEq"),
-  { cluster: "mainnet-beta" },
-);
+const dlmmPool = await DLMM.create(connection, poolAddress, {
+  cluster: "mainnet-beta",
+});
 
 // DAMM v2
 const cpAmm = new CpAmm(connection);
