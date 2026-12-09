@@ -1,6 +1,6 @@
 ![Meteora](https://github.com/MeteoraAg/.github/blob/main/meteora/meteora-banner.gif?raw=true)
 
-### Building world-class dynamic liquidity pools for the biggest LP community.
+### Building world-class dynamic liquidity pools for Liquidity Providers, Launchpads and Token Launches.
 
 [App](https://app.meteora.ag) · [Docs](https://docs.meteora.ag) · [Discord](https://discord.gg/meteora) · [X](https://x.com/MeteoraAG)
 
