@@ -60,40 +60,37 @@ claude mcp add --transport http meteora https://docs.meteora.ag/mcp
 
 ## Quick start
 
-Install the SDK you need, then create a client from a mainnet connection. DLMM creates one client per pool. DLMM Pro, DAMM v2, and DBC each create one client for every pool on that connection. Program IDs are the same on mainnet and devnet. Replace `POOL_ADDRESS` with a pool on that cluster.
+Install the SDK you need, then create a client from a mainnet RPC. These SDKs are built on `@solana/kit`, which is a peer dependency. DLMM creates one client per pool. DLMM Pro, DAMM v2, and DBC each create one client for every pool on that RPC. Program IDs are the same on mainnet and devnet. Replace `POOL_ADDRESS` with a pool on that cluster.
 
 ```bash
-npm install @meteora-ag/dlmm-pro-sdk @meteora-ag/dlmm @meteora-ag/cp-amm-sdk @meteora-ag/dynamic-bonding-curve-sdk @solana/web3.js @solana/spl-token @coral-xyz/anchor bn.js
+npm install @meteora-ag/dlmm-pro-sdk @meteora-ag/dlmm @meteora-ag/cp-amm-sdk @meteora-ag/dynamic-bonding-curve-sdk @solana/kit
 ```
 
 ```typescript
-import { Connection, PublicKey } from "@solana/web3.js";
+import { address, createSolanaRpc } from "@solana/kit";
 import { DlmmProClient } from "@meteora-ag/dlmm-pro-sdk";
 import DLMM from "@meteora-ag/dlmm";
 import { CpAmm } from "@meteora-ag/cp-amm-sdk";
 import { DynamicBondingCurveClient } from "@meteora-ag/dynamic-bonding-curve-sdk";
 
-const connection = new Connection(
-  "https://api.mainnet-beta.solana.com",
-  "confirmed",
-);
-const poolAddress = new PublicKey("POOL_ADDRESS");
+const rpc = createSolanaRpc("https://api.mainnet-beta.solana.com");
+const poolAddress = address("POOL_ADDRESS");
 
 // DLMM Pro. One client covers every pool.
-const dlmmPro = new DlmmProClient(connection);
+const dlmmPro = new DlmmProClient(rpc);
 const dlmmProPool = await dlmmPro.state.fetchPool(poolAddress);
 
 // DLMM. One client per pool. This address is the getting-started example.
-const dlmmPool = await DLMM.create(connection, poolAddress, {
+const dlmmPool = await DLMM.create(rpc, poolAddress, {
   cluster: "mainnet-beta",
 });
 
 // DAMM v2
-const cpAmm = new CpAmm(connection);
+const cpAmm = new CpAmm(rpc);
 const dammPool = await cpAmm.fetchPoolState(poolAddress);
 
 // DBC
-const dbc = new DynamicBondingCurveClient(connection, "confirmed");
+const dbc = new DynamicBondingCurveClient(rpc);
 const dbcPool = await dbc.state.getPool(poolAddress);
 ```
 
