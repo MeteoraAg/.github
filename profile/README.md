@@ -100,22 +100,6 @@ Getting started: [DLMM Pro](https://docs.meteora.ag/developer-guides/dlmm-pro/ty
 
 ---
 
-## Security
-
-To report a vulnerability in DLMM Pro, DLMM, DAMM v2, or DBC, email [security_met@meteora.ag](mailto:security_met@meteora.ag). Do not post the details publicly before it is fixed.
-
-Include the following in the email:
-
-- The affected program and version or commit.
-- A description of the vulnerability, any required conditions, and its impact.
-- Steps to reproduce the issue.
-
-Attach supporting files only when they are necessary. Markdown files and source code needed to reproduce the issue are accepted. Reports that contain archives (ZIP, RAR, or TAR), PDFs, compiled binaries, or executable files will not be reviewed.
-
-Published reviews are in the [audit index](https://docs.meteora.ag/resources/audits/overview).
-
----
-
 ## Links
 
 [Discord](https://discord.gg/meteora) · [X](https://x.com/MeteoraAG) · [Blog](https://blog.meteora.ag) · [YouTube](https://www.youtube.com/@meteora-ag) · [LinkedIn](https://www.linkedin.com/company/meteora-ag/)
